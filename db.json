@@ -1,0 +1,11 @@
+{
+  "contactos": [
+    {
+      "id": "1",
+      "nombre": "Carolina Pérez",
+      "telefono": "300 123 4567",
+      "correo": "carolina@sena.edu.co",
+      "etiqueta": "Compañera"
+    }
+  ]
+}
